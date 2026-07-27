@@ -1,0 +1,10 @@
+node_modules/
+uploads/
+media.json
+*.mp3
+*.mp4
+*.wav
+*.ogg
+*.webm
+.DS_Store
+Thumbs.db
